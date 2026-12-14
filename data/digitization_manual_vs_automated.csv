@@ -1,0 +1,72 @@
+trial,scenario,endpoint,month,arm,table_s1,automated,type,source
+KEYNOTE-181,6,OS,12,Pembrolizumab,47.2,48.2,manual,Kojima JCO 2020 appendix Fig S4
+KEYNOTE-181,6,OS,12,Chemotherapy,27.2,22.6,manual,Kojima JCO 2020 appendix Fig S4
+KEYNOTE-181,6,OS,24,Pembrolizumab,15.8,15.9,manual,Kojima JCO 2020 appendix Fig S4
+KEYNOTE-181,6,OS,24,Chemotherapy,10.7,10.8,manual,Kojima JCO 2020 appendix Fig S4
+RATIONALE-302,7,OS,24,Tislelizumab,18,18.1,manual,Shen JCO 2022 Fig 2A
+RATIONALE-302,7,OS,24,Chemotherapy,7.7,7.9,manual,Shen JCO 2022 Fig 2A
+TOPAZ-1,18,PFS,12,Durvalumab + GemCis,16.1,16.0,manual,Oh NEJM Evid 2022 Fig 1B
+TOPAZ-1,18,PFS,12,Placebo + GemCis,6.9,6.6,manual,Oh NEJM Evid 2022 Fig 1B
+HIMALAYA,21,PFS,12,STRIDE,21.9,22.1,manual,Abou-Alfa NEJM Evid 2022 Fig 1B
+HIMALAYA,21,PFS,12,Sorafenib,16.7,16.9,manual,Abou-Alfa NEJM Evid 2022 Fig 1B
+HIMALAYA,21,PFS,24,STRIDE,12.2,12.6,manual,Abou-Alfa NEJM Evid 2022 Fig 1B
+HIMALAYA,21,PFS,24,Sorafenib,5.9,6.4,manual,Abou-Alfa NEJM Evid 2022 Fig 1B
+HIMALAYA,24,PFS,12,Durvalumab,18.7,18.9,manual,Abou-Alfa NEJM Evid 2022 Fig 1B
+HIMALAYA,24,PFS,24,Durvalumab,9.5,10.0,manual,Abou-Alfa NEJM Evid 2022 Fig 1B
+CheckMate 9DW,22,OS,12,Nivolumab + ipilimumab,69.3,69.4,manual,Yau Lancet 2025 Fig 2A
+CheckMate 9DW,22,OS,12,Lenvatinib or sorafenib,69.3,69.7,manual,Yau Lancet 2025 Fig 2A
+CheckMate 9DW,22,OS,36,Nivolumab + ipilimumab,38.1,37.2,manual,Yau Lancet 2025 Fig 2A (prints 38)
+CheckMate 9DW,22,OS,36,Lenvatinib or sorafenib,23.9,24.5,manual,Yau Lancet 2025 Fig 2A (prints 24)
+CheckMate 9DW,22,PFS,12,Nivolumab + ipilimumab,41.5,41.3,manual,Yau Lancet 2025 appendix Fig S3A
+CheckMate 9DW,22,PFS,12,Lenvatinib or sorafenib,40.4,39.8,manual,Yau Lancet 2025 appendix Fig S3A
+CheckMate 9DW,22,PFS,24,Nivolumab + ipilimumab,28.6,28.4,manual,Yau Lancet 2025 appendix Fig S3A
+CheckMate 9DW,22,PFS,24,Lenvatinib or sorafenib,12.3,12.1,manual,Yau Lancet 2025 appendix Fig S3A
+CheckMate 9DW,22,PFS,36,Nivolumab + ipilimumab,20.3,20.1,manual,Yau Lancet 2025 appendix Fig S3A
+CheckMate 9DW,22,PFS,36,Lenvatinib or sorafenib,4.9,4.7,manual,Yau Lancet 2025 appendix Fig S3A
+RATIONALE-301,23,OS,12,Tislelizumab,59.5,58.3,manual,Qin JAMA Oncol 2023 Fig 2A
+RATIONALE-301,23,OS,12,Sorafenib,59.5,57.4,manual,Qin JAMA Oncol 2023 Fig 2A
+MATTERHORN,16,EFS,12,Durvalumab + FLOT,77.6,78.3,manual,Janjigian NEJM 2025 Fig 1
+MATTERHORN,16,EFS,12,Placebo + FLOT,73.6,74.7,manual,Janjigian NEJM 2025 Fig 1
+MATTERHORN,16,EFS,36,Durvalumab + FLOT,61.7,62.8,manual,Janjigian NEJM 2025 Fig 1
+MATTERHORN,16,EFS,36,Placebo + FLOT,46.7,49.0,manual,Janjigian NEJM 2025 Fig 1
+MATTERHORN,16,OS,12,Durvalumab + FLOT,86.5,85.6,manual,Janjigian NEJM 2025 Fig 3A
+MATTERHORN,16,OS,12,Placebo + FLOT,86.5,85.3,manual,Janjigian NEJM 2025 Fig 3A
+MATTERHORN,16,OS,24,Durvalumab + FLOT,75.5,75.2,manual,Janjigian NEJM 2025 Fig 3A (prints 75.7)
+MATTERHORN,16,OS,36,Durvalumab + FLOT,68.6,68.6,manual,Janjigian NEJM 2025 Fig 3A
+MATTERHORN,16,OS,36,Placebo + FLOT,61.9,62.4,manual,Janjigian NEJM 2025 Fig 3A
+ATOMIC,28,DFS,12,Atezolizumab + mFOLFOX6,95.4,94.8,manual,Sinicrope NEJM 2026 Fig 2
+ATOMIC,28,DFS,12,mFOLFOX6,86,86.2,manual,Sinicrope NEJM 2026 Fig 2
+ATOMIC,28,DFS,24,Atezolizumab + mFOLFOX6,89.7,89.2,manual,Sinicrope NEJM 2026 Fig 2
+ATOMIC,28,DFS,24,mFOLFOX6,80,79.6,manual,Sinicrope NEJM 2026 Fig 2
+POD1UM-303,29,PFS,12,Retifanlimab + CP,41.3,41.3,manual,Rao Lancet 2025 Fig 2A
+POD1UM-303,29,PFS,12,Placebo + CP,22,21.9,manual,Rao Lancet 2025 Fig 2A
+POD1UM-303,29,PFS,24,Retifanlimab + CP,26.6,28.3,manual,Rao Lancet 2025 Fig 2A
+POD1UM-303,29,PFS,24,Placebo + CP,10.8,11.0,manual,Rao Lancet 2025 Fig 2A
+POD1UM-303,29,OS,12,Retifanlimab + CP,68.5,79.2,manual,Rao Lancet 2025 Fig 2B
+POD1UM-303,29,OS,12,Placebo + CP,40.1,66.0,manual,Rao Lancet 2025 Fig 2B
+POD1UM-303,29,OS,24,Retifanlimab + CP,22.8,61.2,manual,Rao Lancet 2025 Fig 2B
+POD1UM-303,29,OS,24,Placebo + CP,14.8,48.9,manual,Rao Lancet 2025 Fig 2B
+RATIONALE-306,4,OS,12,Tislelizumab + ChT,69.2,66.3,manual,FDA BLA 761380 review Fig 6a
+RATIONALE-306,4,OS,12,Placebo + ChT,45.8,43.5,manual,FDA BLA 761380 review Fig 6a
+RATIONALE-306,4,OS,24,Tislelizumab + ChT,38.5,37.6,manual,FDA BLA 761380 review Fig 6a
+RATIONALE-306,4,OS,24,Placebo + ChT,24.3,24.5,manual,FDA BLA 761380 review Fig 6a
+TOPAZ-1,18,OS,12,Durvalumab + GemCis,53.6,54.6,manual,Oh JAMA Oncol 2026 Fig 1
+TOPAZ-1,18,OS,12,Placebo + GemCis,47.2,47.8,manual,Oh JAMA Oncol 2026 Fig 1
+IMbrave150,20,OS,12,Atezolizumab + bevacizumab,66.7,66.7,manual,Cheng J Hepatol 2022 Fig 2A
+IMbrave150,20,OS,12,Sorafenib,55.9,56.3,manual,Cheng J Hepatol 2022 Fig 2A
+IMbrave150,20,OS,24,Atezolizumab + bevacizumab,42.4,41.7,manual,Cheng J Hepatol 2022 Fig 2A
+IMbrave150,20,OS,24,Sorafenib,31.1,30.9,manual,Cheng J Hepatol 2022 Fig 2A
+IMbrave150,20,PFS,12,Atezolizumab + bevacizumab,35.1,35.1,manual,Cheng J Hepatol 2022 Fig 2B
+IMbrave150,20,PFS,12,Sorafenib,20.6,20.5,manual,Cheng J Hepatol 2022 Fig 2B
+IMbrave150,20,PFS,24,Atezolizumab + bevacizumab,13.4,13.3,manual,Cheng J Hepatol 2022 Fig 2B
+IMbrave150,20,PFS,24,Sorafenib,4.4,4.5,manual,Cheng J Hepatol 2022 Fig 2B
+HIMALAYA,21,OS,12,STRIDE,60.5,60.2,manual,Rimassa J Hepatol 2025 Fig 1
+HIMALAYA,21,OS,12,Sorafenib,56.2,56.3,manual,Rimassa J Hepatol 2025 Fig 1
+KEYNOTE-177,27,PFS,12,Pembrolizumab,53,54.6,manual,Andre Ann Oncol 2025 Fig 1A
+KEYNOTE-177,27,PFS,12,Chemotherapy,38.4,38.9,manual,Andre Ann Oncol 2025 Fig 1A
+KEYNOTE-177,27,PFS,24,Pembrolizumab,49,48.5,manual,Andre Ann Oncol 2025 Fig 1A
+KEYNOTE-177,27,PFS,24,Chemotherapy,22.5,22.0,manual,Andre Ann Oncol 2025 Fig 1A
+KEYNOTE-177,27,OS,12,Pembrolizumab,77.8,77.5,manual,Andre Ann Oncol 2025 Fig 1B
+KEYNOTE-177,27,OS,12,Chemotherapy,74,73.4,manual,Andre Ann Oncol 2025 Fig 1B
+KEYNOTE-177,27,OS,24,Pembrolizumab,67.9,67.6,manual,Andre Ann Oncol 2025 Fig 1B
+KEYNOTE-177,27,OS,24,Chemotherapy,60,59.6,manual,Andre Ann Oncol 2025 Fig 1B

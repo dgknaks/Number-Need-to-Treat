@@ -1,0 +1,28 @@
+trial,endpoint,month,arm,reported_pct,digitized_pct,difference_pp
+TOPAZ-1,OS,12,Durvalumab + GemCis,54.1,54.0,-0.1
+TOPAZ-1,OS,12,Placebo + GemCis,48.0,47.8,-0.2
+TOPAZ-1,OS,18,Durvalumab + GemCis,35.1,35.0,-0.1
+TOPAZ-1,OS,18,Placebo + GemCis,25.6,25.5,-0.1
+TOPAZ-1,OS,24,Durvalumab + GemCis,24.9,24.8,-0.1
+TOPAZ-1,OS,24,Placebo + GemCis,10.4,10.2,-0.2
+KEYNOTE-966,OS,12,Pembrolizumab + GemCis,52,51.7,-0.3
+KEYNOTE-966,OS,12,Placebo + GemCis,44,44.1,+0.1
+KEYNOTE-966,OS,24,Pembrolizumab + GemCis,25,25.0,+0.0
+KEYNOTE-966,OS,24,Placebo + GemCis,18,18.2,+0.2
+CheckMate 9DW,OS,24,Nivolumab + ipilimumab,49,50.1,+1.1
+CheckMate 9DW,OS,24,Lenvatinib/sorafenib,39,40.3,+1.3
+CheckMate 9DW,OS,36,Nivolumab + ipilimumab,38,37.2,-0.8
+CheckMate 9DW,OS,36,Lenvatinib/sorafenib,24,24.5,+0.5
+CheckMate 8HW,PFS,12,Nivolumab + ipilimumab,79,79.0,+0.0
+CheckMate 8HW,PFS,12,Chemotherapy,21,20.7,-0.3
+CheckMate 8HW,PFS,24,Nivolumab + ipilimumab,72,72.9,+0.9
+CheckMate 8HW,PFS,24,Chemotherapy,14,13.9,-0.1
+HIMALAYA,OS,18,STRIDE,48.7,48.5,-0.2
+HIMALAYA,OS,18,Durvalumab,47.4,47.7,+0.3
+HIMALAYA,OS,18,Sorafenib,41.5,41.3,-0.2
+HIMALAYA,OS,24,STRIDE,40.5,40.2,-0.3
+HIMALAYA,OS,24,Durvalumab,39.6,39.6,+0.0
+HIMALAYA,OS,24,Sorafenib,32.6,32.5,-0.1
+HIMALAYA,OS,36,STRIDE,30.7,30.5,-0.2
+HIMALAYA,OS,36,Durvalumab,24.7,24.4,-0.3
+HIMALAYA,OS,36,Sorafenib,20.2,20.0,-0.2
