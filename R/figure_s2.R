@@ -36,7 +36,7 @@ pB <- ggplot(dB, aes(x, d)) +
   scale_shape_manual(values = c(21, 23)) + scale_fill_manual(values = c(BLUE, ORANGE)) +
   scale_x_continuous(breaks = seq_along(order), labels = labs_x, limits = c(0.5, length(order) + 0.5), expand = c(0, 0)) +
   scale_y_continuous(limits = c(-1.6, 1.6)) +
-  labs(x = NULL, y = "Digitized − reported, percentage points", tag = "B") + th +
+  labs(x = NULL, y = "Digitized minus reported, percentage points", tag = "B") + th +
   theme(panel.grid.major.x = element_blank(), axis.ticks.x = element_blank())
 draw <- function() {
   grid.newpage()
@@ -45,5 +45,5 @@ draw <- function() {
   print(pB, vp = viewport(layout.pos.row = 1, layout.pos.col = 2))
 }
 dir.create("Figures", showWarnings = FALSE)
-pdf("Figures/FigureS2.pdf", width = 7.6, height = 3.4, useDingbats = FALSE); draw(); invisible(dev.off())
+cairo_pdf("Figures/FigureS2.pdf", width = 7.6, height = 3.4); draw(); invisible(dev.off())
 png("Figures/FigureS2.png", width = 7.6, height = 3.4, units = "in", res = 600); draw(); invisible(dev.off())
