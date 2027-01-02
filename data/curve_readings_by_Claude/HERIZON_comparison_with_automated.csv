@@ -1,6 +1,0 @@
-endpoint,month,new_zani_tisle_chemo,new_trastuzumab_chemo,automated_zani_tisle_chemo,automated_trastuzumab_chemo,new_NNT,automated_NNT,NNT_changed
-PFS,12,51.3,32.6,51.1,32.6,6,6,no
-PFS,24,38.1,15.7,38.1,15.6,5,5,no
-PFS,36,34.2,10.5,34.2,10.6,5,5,no
-OS,12,74.2,69.0,74.2,68.2,20,17,yes
-OS,36,39.3,24.8,39.6,24.9,7,7,no
