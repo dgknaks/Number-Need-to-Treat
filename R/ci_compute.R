@@ -5,13 +5,13 @@
 # Run from the repository root: Rscript R/ci_compute.R
 cards <- read.csv("data/cards.csv", stringsAsFactors = FALSE, check.names = FALSE, na.strings = c("", "NA"))
 nn <- read.csv("data/per_arm_n.csv", stringsAsFactors = FALSE, check.names = FALSE, na.strings = c("", "NA"))
-HR <- list(`1` = c(0.62, 0.48, 0.79), `2` = c(0.62, 0.48, 0.80), `4` = c(0.64, 0.51, 0.80), `5` = c(0.79, 0.64, 0.97),
-  `6` = c(0.64, 0.46, 0.90), `7` = c(0.70, 0.57, 0.85), `8` = c(0.71, 0.61, 0.81), `9` = c(0.76, 0.65, 0.85),
+HR <- list(`1` = c(0.74, 0.62, 0.89), `2` = c(0.75, 0.62, 0.90), `4` = c(0.67, 0.55, 0.82), `5` = c(0.79, 0.64, 0.97),
+  `6` = c(0.64, 0.46, 0.90), `7` = c(0.70, 0.57, 0.85), `8` = c(0.71, 0.61, 0.81), `9` = c(0.76, 0.67, 0.85),
   `11` = c(0.74, 0.66, 0.84), `12` = c(0.73, 0.60, 0.88), `13` = c(0.78, 0.67, 0.91), `14` = c(0.79, 0.66, 0.95),
   `15` = c(0.85, 0.70, 1.04), `16` = c(0.78, 0.63, 0.96), `17` = c(0.79, 0.63, 0.99), `18` = c(0.75, 0.64, 0.88),
-  `19` = c(0.86, 0.75, 0.99), `20` = c(0.66, 0.52, 0.85), `21` = c(0.76, 0.65, 0.89), `22` = c(0.79, 0.65, 0.96),
-  `23` = c(0.85, 0.71, 1.02), `24` = c(0.85, 0.73, 1.00), `26` = c(0.61, 0.45, 0.83), `27` = c(0.73, 0.53, 0.99),
-  `29` = c(0.70, 0.49, 1.01))
+  `19` = c(0.86, 0.75, 0.98), `20` = c(0.66, 0.52, 0.85), `21` = c(0.76, 0.65, 0.89), `22` = c(0.79, 0.65, 0.96),
+  `23` = c(0.85, 0.71, 1.02), `24` = c(0.85, 0.73, 1.00), `25` = c(0.37, 0.24, 0.57), `26` = c(0.66, 0.44, 0.99), `27` = c(0.73, 0.53, 0.99),
+  `29` = c(0.70, 0.49, 1.01), `30` = c(0.72, 0.57, 0.90))
 z <- 1.959964
 wilson <- function(x, n) {
   p <- x / n; d <- 1 + z^2 / n; c <- p + z^2 / (2 * n); h <- z * sqrt(p * (1 - p) / n + z^2 / (4 * n^2))
@@ -31,6 +31,8 @@ fmt <- function(d, lo, hi, pos = "NNTB", neg = "NNTH") {
 f1 <- function(x) sprintf("%.1f", x)
 pp <- function(v) sprintf("%s (%s to %s)", f1(100 * v[1]), f1(100 * v[2]), f1(100 * v[3]))
 OS_ITT <- list(`5` = c(210, 209), `20` = c(336, 165))
+# ORR denominators that differ from the efficacy n (patients with measurable disease)
+ORR_N <- list(`30` = c(280, 283))
 keys <- c("id", "trial", "regimen", "population", "ORR_diff_pp", "ORR_NNT_95CI", "TRAE_diff_pp", "NNH_95CI", "OS24_obs_diff_pp",
   "OS24_obs_NNT", "OS24_AA_diff_pp", "OS24_AA_NNT_95CI", "OS24_binom_NNT_95CI")
 out <- lapply(seq_len(nrow(cards)), function(k) {
@@ -38,8 +40,9 @@ out <- lapply(seq_len(nrow(cards)), function(k) {
   row <- setNames(as.list(rep("", length(keys))), keys)
   row$id <- i; row$trial <- r$trial; row$regimen <- r$regimen; row$population <- r$biomarker
   ni <- n$n_io_efficacy; nc <- n$n_control_efficacy
+  on <- ORR_N[[as.character(i)]]; if (is.null(on)) on <- c(ni, nc)
   if (!is.na(r$ORR_io) && !is.na(ni)) {
-    v <- newcombe(r$ORR_io / 100, ni, r$ORR_c / 100, nc)
+    v <- newcombe(r$ORR_io / 100, on[1], r$ORR_c / 100, on[2])
     row$ORR_diff_pp <- pp(v)
     row$ORR_NNT_95CI <- if (v[1] > 0) fmt(v[1], v[2], v[3]) else sprintf("NB; diff CI %s to %s pp", f1(100 * v[2]), f1(100 * v[3]))
   }

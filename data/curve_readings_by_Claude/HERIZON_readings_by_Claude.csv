@@ -1,0 +1,19 @@
+endpoint,arm,month,read_percent,printed_percent,read_minus_printed,use,reader,author_approval
+PFS,zanidatamab + tislelizumab + chemotherapy,9,59.6,59.7,-0.1,calibration check,"Claude (AI), points clicked in plotextractor.com",not applicable
+PFS,zanidatamab + tislelizumab + chemotherapy,12,51.3,,,reading,"Claude (AI), points clicked in plotextractor.com",approved by the first author (2027-01-02)
+PFS,zanidatamab + tislelizumab + chemotherapy,18,43.7,43.9,-0.2,calibration check,"Claude (AI), points clicked in plotextractor.com",not applicable
+PFS,zanidatamab + tislelizumab + chemotherapy,24,38.1,,,reading,"Claude (AI), points clicked in plotextractor.com",approved by the first author (2027-01-02)
+PFS,zanidatamab + tislelizumab + chemotherapy,36,34.2,,,reading,"Claude (AI), points clicked in plotextractor.com",approved by the first author (2027-01-02)
+PFS,trastuzumab + chemotherapy,9,43.7,43.7,+0.0,calibration check,"Claude (AI), points clicked in plotextractor.com",not applicable
+PFS,trastuzumab + chemotherapy,12,32.6,,,reading,"Claude (AI), points clicked in plotextractor.com",approved by the first author (2027-01-02)
+PFS,trastuzumab + chemotherapy,18,21.0,20.9,+0.1,calibration check,"Claude (AI), points clicked in plotextractor.com",not applicable
+PFS,trastuzumab + chemotherapy,24,15.7,,,reading,"Claude (AI), points clicked in plotextractor.com",approved by the first author (2027-01-02)
+PFS,trastuzumab + chemotherapy,36,10.5,,,reading,"Claude (AI), points clicked in plotextractor.com",approved by the first author (2027-01-02)
+OS,zanidatamab + tislelizumab + chemotherapy,12,74.2,,,reading,"Claude (AI), points clicked in plotextractor.com",approved by the first author (2027-01-02)
+OS,zanidatamab + tislelizumab + chemotherapy,24,54.4,54.3,+0.1,calibration check,"Claude (AI), points clicked in plotextractor.com",not applicable
+OS,zanidatamab + tislelizumab + chemotherapy,30,43.8,43.8,-0.0,calibration check,"Claude (AI), points clicked in plotextractor.com",not applicable
+OS,zanidatamab + tislelizumab + chemotherapy,36,39.3,,,reading,"Claude (AI), points clicked in plotextractor.com",approved by the first author (2027-01-02)
+OS,trastuzumab + chemotherapy,12,69.0,,,reading,"Claude (AI), points clicked in plotextractor.com",approved by the first author (2027-01-02)
+OS,trastuzumab + chemotherapy,24,38.8,38.8,-0.0,calibration check,"Claude (AI), points clicked in plotextractor.com",not applicable
+OS,trastuzumab + chemotherapy,30,29.9,30.0,-0.1,calibration check,"Claude (AI), points clicked in plotextractor.com",not applicable
+OS,trastuzumab + chemotherapy,36,24.8,,,reading,"Claude (AI), points clicked in plotextractor.com",approved by the first author (2027-01-02)

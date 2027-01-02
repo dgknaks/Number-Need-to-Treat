@@ -4,7 +4,7 @@
 # Run from the repository root: Rscript R/R2_sensitivity.R
 # Reads the Table S1 NNT/NNH values (columns s_*) from data/cards.csv.
 #
-# Counting rule (reproduces the manuscript's 114/145 = 78.6% exactly):
+# Counting rule (reproduces the manuscript's 121/156 = 77.6% exactly):
 #   - NNT "NA" or "NB" (no benefit)  -> comparison not counted
 #   - NNH "NA"                       -> comparison not counted
 #   - NNH "NEH" (no excess harm)     -> counted as NNT < NNH
@@ -16,7 +16,7 @@ S1_SET <- data.frame(trial = cards$trial,
                      ORR = cards$s_ORR, PFS12 = cards$s_PFS12, PFS24 = cards$s_PFS24, PFS36 = cards$s_PFS36,
                      OS12 = cards$s_OS12, OS24 = cards$s_OS24, OS36 = cards$s_OS36, NNH = cards$s_NNH,
                      stringsAsFactors = FALSE)
-stopifnot(nrow(S1_SET) == 29)
+stopifnot(nrow(S1_SET) == 30)   # row 30 = HERIZON-GEA-01 (same population for efficacy and safety)
 
 ENDPOINTS <- c("ORR", "PFS12", "PFS24", "PFS36", "OS12", "OS24", "OS36")
 
@@ -52,7 +52,7 @@ summarise <- function(label, keep) {
 }
 
 res <- rbind(
-  summarise("Primary (as submitted)",                               rep(TRUE, nrow(long))),
+  summarise("Primary",                               rep(TRUE, nrow(long))),
   summarise("24-month OS only",                                     long$endpoint == "OS24"),
   summarise("24-month OS, one scenario per trial",                  long$endpoint == "OS24" & FIRST_PER_TRIAL[long$row]),
   summarise("One scenario per trial, all endpoints",                FIRST_PER_TRIAL[long$row]),
@@ -61,10 +61,10 @@ res <- rbind(
 )
 print(res, row.names = FALSE)
 
-# Expected output (checked against the manuscript's Section 3.3 counts):
-#  Primary 145/114/78.6; OS24 25/20/80.0; OS24 one per trial 18/14/77.8;
-#  one per trial 105/84/80.0; same population 85/77/90.6; excess harm 83/52/62.7
+# Expected output (Table S4 of the revised manuscript):
+#  Primary 156/121/77.6; OS24 27/21/77.8; OS24 one per trial 20/16/80.0;
+#  one per trial 117/93/79.5; same population 96/86/89.6; excess harm 90/55/61.1
 
-# Per-endpoint breakdown of the primary analysis (should match Section 3.3)
+# Per-endpoint breakdown of the primary analysis (should match the Results)
 print(aggregate(favorable ~ endpoint, data = long[long$evaluable, ],
                 FUN = function(x) sprintf("%d/%d (%.1f%%)", sum(x), length(x), 100 * mean(x))))
